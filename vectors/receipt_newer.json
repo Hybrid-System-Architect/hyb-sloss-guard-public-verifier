@@ -1,0 +1,36 @@
+{
+  "public_key": "fe06985e5b11db279b417921193eecd7d714de61a4238148210b6a421c0e359e",
+  "receipt": {
+    "decisions": {
+      "admin/issue/receipt_issued": 1,
+      "hook/allow/allow": 7,
+      "hook/deny/credential_read": 2,
+      "hook/deny/unsupported_shell_syntax": 1
+    },
+    "format": "hyb-sloss-guard-receipt/1",
+    "issued": "2026-12-04T23:15:26Z",
+    "ledger": {
+      "archived_segments": 0,
+      "count": 11,
+      "first": "2026-12-04T23:15:25Z",
+      "fragment_fingerprints": 0,
+      "head": "5b745617fedcbf0b3978fa8a2144ddb6de81d80b49f73168e928950689c91d86",
+      "last": "2026-12-04T23:15:26Z",
+      "verified": "all segments"
+    },
+    "policy": {
+      "digest": "e89d6225bc344bea1820f8c2d7c4ee4e158298e4b23583c2d7ebf297b107ec31",
+      "entries": {
+        "commands": 0,
+        "host_tools": 0,
+        "mcp_tools": 0,
+        "protected": 0
+      },
+      "mode": "enforce",
+      "version": 3
+    },
+    "software": "HYB-SlossGuard 1.1.0",
+    "workspace": "049c9ee11e7888ab147e97ce92da289711239d4d071516d9a0a23ed2ae459fdc"
+  },
+  "signature": "7b02431d64fe6a7e82bcca49cc3c9f096d6d903f1d20431c48cc251b6fff22bad1f1c02346439e07b8da981e9008a8251e62040e573dafbe8cb9fc2d9daa670c"
+}
